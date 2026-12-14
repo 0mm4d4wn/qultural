@@ -1,0 +1,69 @@
+{# Top Bar #}
+<div class="top-bar">
+
+  <span class="top-bar-date">
+    {{ "now"|date("l, d F Y") }}
+  </span>
+
+  <div class="top-bar-links">
+    <a href="/ediciones">Ediciones anteriores</a>
+    <a href="/contacto">Contacto</a>
+    <a href="#">ES / EN</a>
+  </div>
+
+</div>
+
+
+{# Masthead #}
+<header class="masthead">
+
+  <div class="masthead-inner">
+
+    <div class="masthead-side left">
+      <strong>El periódico del</strong>
+      Paisaje Cultural Cafetero
+    </div>
+
+    <div class="masthead-logo">
+      <a href="{{ path('<front>') }}">
+        <img
+          src="{{ base_path ~ directory }}/images/logo-web-red.png"
+          alt="Qultural"
+        >
+      </a>
+    </div>
+
+    <div class="masthead-side right">
+      <strong>Qultural</strong>
+      El periódico del Quindío
+    </div>
+
+  </div>
+
+  {{ page.header }}
+
+</header>
+
+
+{# Main Navigation #}
+<nav class="main-navigation" aria-label="Navegación principal">
+
+  <div class="nav-container">
+
+    <button
+      class="menu-toggle"
+      id="menuToggle"
+      aria-label="Abrir menú"
+      aria-expanded="false"
+      aria-controls="navLinks"
+    >
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    {{ page.primary_menu }}
+
+  </div>
+
+</nav>

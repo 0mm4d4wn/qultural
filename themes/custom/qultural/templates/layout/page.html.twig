@@ -1,0 +1,76 @@
+
+{{ page_top }}
+
+<div class="site-wrapper">
+
+  {# Shared header: top bar and masthead #}
+  {% include '@qultural/includes/header.html.twig' %}
+
+  {# Main content area #}
+  <main class="main-content">
+
+    {{ page.highlighted }}
+    {{ page.breadcrumb }}
+
+    <div class="container">
+      <div class="content-layout">
+
+        <div class="content-main">
+          {{ page.content }}
+        </div>
+
+        {% if page.sidebar %}
+          <aside class="content-sidebar">
+            {{ page.sidebar }}
+          </aside>
+        {% endif %}
+
+      </div>
+    </div>
+
+  </main>
+
+  {# Shared footer #}
+  {% include '@qultural/includes/footer.html.twig' %}
+
+</div>
+
+{{ page_bottom }}
+
+{{ page_top }}
+
+<div class="site-wrapper">
+
+  {# Shared header: top bar and masthead #}
+  {% include '@qultural/includes/header.html.twig' %}
+
+  {# Main content area #}
+  <main class="main-content">
+
+    {{ page.highlighted }}
+    {{ page.breadcrumb }}
+
+    <div class="container">
+      <div class="content-layout">
+
+        <div class="content-main">
+          {{ page.content }}
+        </div>
+
+        {% if page.sidebar %}
+          <aside class="content-sidebar">
+            {{ page.sidebar }}
+          </aside>
+        {% endif %}
+
+      </div>
+    </div>
+
+  </main>
+
+  {# Shared footer #}
+  {% include '@qultural/includes/footer.html.twig' %}
+
+</div>
+
+{{ page_bottom }}

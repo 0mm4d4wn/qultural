@@ -1,0 +1,36 @@
+{{ page_top }}
+
+<div class="site-wrapper">
+
+  {# Shared header #}
+  {% include '@qultural/includes/header.html.twig' %}
+
+  <main class="homepage">
+
+    {# 01. Hero / Portada #}
+    {% if page.hero %}
+      <section class="hero" id="portada">
+        {{ page.hero }}
+      </section>
+    {% endif %}
+
+    {# 02. Highlighted content #}
+    {% if page.highlighted %}
+      <section class="homepage-highlighted">
+        {{ page.highlighted }}
+      </section>
+    {% endif %}
+
+    {# 03. Homepage editorial sections #}
+    <div class="homepage-sections container">
+      {{ page.content }}
+    </div>
+
+  </main>
+
+  {# Shared footer #}
+  {% include '@qultural/includes/footer.html.twig' %}
+
+</div>
+
+{{ page_bottom }}

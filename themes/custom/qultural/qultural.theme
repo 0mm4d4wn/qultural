@@ -8,7 +8,7 @@
 /**
  * Implements hook_theme().
  */
-function qultural_theme($existing, $type, $theme, $path) {
+function qultural($existing, $type, $theme, $path) {
   return [
     'qultural_page' => [
       'variables' => [],

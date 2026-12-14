@@ -1,0 +1,22 @@
+
+{#
+/**
+ * Main navigation menu.
+ */
+#}
+
+<ul{{ attributes.addClass('nav-links') }} id="navLinks">
+
+  {% for item in items %}
+    <li{{ item.attributes }}>
+
+      <a href="{{ item.url }}"
+         {% if item.in_active_trail %}aria-current="page"{% endif %}
+         {% if item.url.toString() == '/suscribete' %}class="nav-cta"{% endif %}>
+        {{ item.title }}
+      </a>
+
+    </li>
+  {% endfor %}
+
+</ul>
