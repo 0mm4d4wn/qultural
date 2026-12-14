@@ -1,0 +1,5 @@
+name: Qultural Page
+type: module
+description: 'Provides the Qultural homepage.'
+package: Custom
+core_version_requirement: ^10

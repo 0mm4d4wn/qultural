@@ -1,0 +1,10 @@
+global-styling:
+  version: 1.x
+  css:
+    theme:
+      css/page.css: {}
+  js:
+    js/page.js: {}
+  dependencies:
+    - core/drupal
+    - core/once

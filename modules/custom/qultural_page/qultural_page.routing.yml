@@ -1,0 +1,7 @@
+qultural_page.home:
+  path: '/qultural'
+  defaults:
+    _controller: '\Drupal\qultural_page\Controller\QulturalPageController::page'
+    _title: 'Qultural'
+  requirements:
+    _permission: 'access content'

@@ -1,0 +1,13 @@
+name: Qultural
+type: theme
+description: 'Custom theme for Qultural.'
+core_version_requirement: ^10
+base theme: false
+
+version: '1.0'
+
+libraries:
+  - qultural_theme/global-styling
+
+regions:
+  content: Content
